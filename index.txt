@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadir Deligöz</title>
+<meta name="claude:search" content="A personal academic homepage for a marketing scholar: biography, research areas, methods, editorial role, education, selected publications with DOI links, and links to research profiles. It reads like a clean one-page faculty site with a labelled research map drawn as a scientific plate. Also known as an academic CV page, faculty profile or researcher homepage.">
+<meta name="description" content="Kadir Deligöz is an Associate Professor of Marketing at Atatürk University (Erzurum, Türkiye) and Managing Editor of Trends in Business and Economics. Research: consumer behavior, brand management, experiential, digital and green marketing.">
+<meta name="author" content="Kadir Deligöz">
+<link rel="canonical" href="https://kadirdeligoz-cyber.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://kadirdeligoz-cyber.github.io/">
+<meta property="og:title" content="Kadir Deligöz, Associate Professor of Marketing, Atatürk University">
+<meta property="og:description" content="Consumer behavior, brand management, experiential, digital and green marketing. Managing Editor of Trends in Business and Economics.">
+<meta property="profile:first_name" content="Kadir">
+<meta property="profile:last_name" content="Deligöz">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://kadirdeligoz-cyber.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0000-0003-3247-9223",
+    "name": "Kadir Deligöz",
+    "url": "https://kadirdeligoz-cyber.github.io/",
+    "alternateName": ["Kadir Deligoz", "K. Deligöz", "Kadir DELİGÖZ"],
+    "honorificPrefix": "Assoc. Prof. Dr.",
+    "jobTitle": "Associate Professor of Marketing",
+    "description": "Associate Professor in the Department of Production Management and Marketing at Atatürk University and Managing Editor of Trends in Business and Economics. Research on consumer behavior, brand management, experiential marketing, digital marketing and green marketing.",
+    "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-3247-9223"},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Atatürk University",
+      "department": {"@type": "Organization", "name": "Department of Production Management and Marketing, Faculty of Economics and Administrative Sciences"},
+      "address": {"@type": "PostalAddress", "addressLocality": "Erzurum", "addressCountry": "TR"}
+    },
+    "worksFor": {"@type": "CollegeOrUniversity", "name": "Atatürk University"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Atatürk University"},
+    "hasOccupation": [
+      {"@type": "Occupation", "name": "Associate Professor of Marketing"},
+      {"@type": "Occupation", "name": "Managing Editor, Trends in Business and Economics (e-ISSN 2822-2652)"},
+      {"@type": "Occupation", "name": "Programme Coordinator, Non-thesis Master's Programme in Marketing, Atatürk University"}
+    ],
+    "memberOf": [
+      {"@type": "Organization", "name": "Quality Commission (KİİTA), Atatürk University", "startDate": "2024"},
+      {"@type": "Organization", "name": "Editorial team, Trends in Business and Economics", "url": "https://dergipark.org.tr/en/pub/trendbusecon"}
+    ],
+    "knowsAbout": ["Consumer behavior", "Brand management", "Experiential marketing", "Digital marketing", "Green marketing", "Sustainable marketing", "Brand anthropomorphism", "Artificial intelligence in marketing", "Structural equation modeling", "Mediation and moderation analysis", "Experimental design", "Academic publishing"],
+    "sameAs": [
+      "https://orcid.org/0000-0003-3247-9223",
+      "https://openalex.org/A5075666873",
+      "https://www.semanticscholar.org/author/2135528493",
+      "https://scholar.google.com/citations?user=LPA8eDMAAAAJ",
+      "https://avesis.atauni.edu.tr/kadir.deligoz"
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ecf2);--mute:light-dark(#4a5061,#a9b0bf);--line:light-dark(#d9dce3,#2a303b);--red:light-dark(#c1121f,#ff6b6b);--blue:light-dark(#0b4f8a,#7cb6ee);--band:light-dark(#0b4f8a,#0b2440);--bandink:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,"Times New Roman",serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,6vw,64px)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:700;margin:0 0 14px}
+.role{font-size:19px;margin:0 0 6px}
+.org{color:var(--mute);margin:0 0 20px}
+.lede{max-width:62ch;margin:0 0 22px}
+.ids{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.ids a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--blue);border-radius:4px;text-decoration:none;font-size:15px}
+.ids a:hover{background:var(--blue);color:var(--bg)}
+figure{margin:0}
+svg.plate{width:100%;height:auto;display:block}
+.plate text{font-family:Literata,Georgia,serif;fill:var(--ink)}
+.plate .lbl{font-size:15px;font-weight:600}
+.plate .sub{font-size:12.5px;fill:var(--mute)}
+.plate .ld{stroke:var(--ink);stroke-width:1;fill:none}
+.plate .core{fill:var(--red)}
+.plate .ring{fill:none;stroke:var(--blue);stroke-width:1.5}
+.plate .dot{fill:var(--blue)}
+figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+nav.scroll{display:flex;gap:22px;white-space:nowrap;padding-block:12px;font-size:15px;border-bottom:1px solid var(--line)}
+nav.scroll a{text-decoration:none;color:var(--ink)}
+nav.scroll a:hover{color:var(--red)}
+section{padding-block:clamp(28px,5vw,48px);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.1;margin:0 0 18px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:10px 0;border-top:1px solid var(--line)}
+.facts b{display:block;font-size:15px;color:var(--red);font-weight:600}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 32px;padding:0;margin:0;list-style:none}
+.areas li{padding:14px 0;border-top:2px solid var(--blue)}
+.areas strong{display:block;font-size:18px}
+.areas span{color:var(--mute);font-size:15.5px}
+ol.pubs{padding:0;margin:0;list-style:none;counter-reset:p}
+ol.pubs li{counter-increment:p;display:grid;grid-template-columns:3.2em minmax(0,1fr);padding:14px 0;border-top:1px solid var(--line)}
+ol.pubs li::before{content:counter(p);font-size:28px;line-height:1;color:var(--red);font-weight:600}
+.cite{margin:0}
+.cite em{font-style:italic}
+.cite .tr{color:var(--mute)}
+.doi{font-size:15px;overflow-wrap:anywhere}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{display:grid;grid-template-columns:4.5em minmax(0,1fr);padding:8px 0;border-top:1px solid var(--line)}
+.edu .y{color:var(--red);font-weight:600}
+.band{background:var(--band);color:var(--bandink);border:0}
+.band h2{color:var(--bandink)}
+.band a{color:var(--bandink)}
+.prof{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;list-style:none;padding:0;margin:0}
+.prof a{display:block;min-height:44px;padding:12px 14px;border:1px solid rgba(255,255,255,.55);border-radius:4px;text-decoration:none}
+.prof a:hover{background:rgba(255,255,255,.12)}
+.prof small{display:block;opacity:.8;font-size:13.5px;overflow-wrap:anywhere}
+footer{padding-block:24px;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.hero,.two{grid-template-columns:minmax(0,1fr)}figure{order:2}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Kadir Deligöz</h1>
+      <p class="role">Associate Professor of Marketing</p>
+      <p class="org">Department of Production Management and Marketing, Faculty of Economics and Administrative Sciences, Atatürk University, Erzurum, Türkiye</p>
+      <p class="lede">I study how consumers relate to brands: why they love, imitate or hate them, how experiences and mascots shape choice, and how artificial intelligence and green claims are changing what people buy. I am Managing Editor of <em>Trends in Business and Economics</em> and a member of the Quality Commission (KİİTA) at Atatürk University.</p>
+      <ul class="ids">
+        <li><a href="https://orcid.org/0000-0003-3247-9223">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=LPA8eDMAAAAJ">Google Scholar</a></li>
+        <li><a href="https://openalex.org/A5075666873">OpenAlex</a></li>
+        <li><a href="https://avesis.atauni.edu.tr/kadir.deligoz">AVESIS</a></li>
+      </ul>
+    </div>
+    <figure>
+      <svg class="plate" viewBox="0 0 560 420" role="img" aria-labelledby="mapT">
+        <title id="mapT">Research map: consumer behavior at the centre, linked to brand management, experiential marketing, digital marketing and AI, and green and sustainable marketing, all studied with experiments and structural equation modeling.</title>
+        <circle class="ring" cx="280" cy="205" r="150" stroke-dasharray="3 6"/>
+        <circle class="ring" cx="280" cy="205" r="92"/>
+        <circle class="core" cx="280" cy="205" r="46"/>
+        <text x="280" y="201" text-anchor="middle" class="lbl" style="fill:#fff">Consumer</text>
+        <text x="280" y="219" text-anchor="middle" class="lbl" style="fill:#fff">behavior</text>
+        <circle class="dot" cx="215" cy="140" r="7"/><path class="ld" d="M215 140 L150 64 L18 64"/>
+        <text x="18" y="38" class="lbl">Brand management</text>
+        <text x="18" y="56" class="sub">brand hate, anthropomorphism</text>
+        <circle class="dot" cx="352" cy="148" r="7"/><path class="ld" d="M352 148 L410 64 L542 64"/>
+        <text x="542" y="38" text-anchor="end" class="lbl">Experiential marketing</text>
+        <text x="542" y="56" text-anchor="end" class="sub">brand preference, mascots</text>
+        <circle class="dot" cx="210" cy="268" r="7"/><path class="ld" d="M210 268 L150 352 L18 352"/>
+        <text x="18" y="372" class="lbl">Digital marketing and AI</text>
+        <text x="18" y="390" class="sub">FOMO, dark patterns</text>
+        <circle class="dot" cx="352" cy="262" r="7"/><path class="ld" d="M352 262 L410 352 L542 352"/>
+        <text x="542" y="372" text-anchor="end" class="lbl">Green marketing</text>
+        <text x="542" y="390" text-anchor="end" class="sub">green buying, freeganism</text>
+        <text x="280" y="414" text-anchor="middle" class="sub">Methods: experiments · SEM · mediation and moderation</text>
+      </svg>
+      <figcaption>Research map. Plate 1.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap"><nav class="scroll" aria-label="Sections"><a href="#about">About</a><a href="#service">Service</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#profiles">Profiles</a></nav></div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About</h2>
+      <p>Kadir Deligöz is an Associate Professor in the Department of Production Management and Marketing, Faculty of Economics and Administrative Sciences, Atatürk University (Erzurum, Türkiye). He received his PhD in Production Management and Marketing from Atatürk University in 2018 with an experimental dissertation on anthropomorphic brand mascots.</p>
+      <p>His research examines consumer behavior, brand management, experiential marketing, digital marketing, and green and sustainable marketing, with recent work on brand anthropomorphism, artificial intelligence in consumer markets, and green consumer behavior. He works with quantitative methods, including structural equation modeling, mediation and moderation analysis, and experimental design.</p>
+      <p>His work has appeared in journals such as <em>Sosyoekonomi</em>, the <em>Journal of Business Research-Turk</em>, and the <em>Atatürk University Journal of Economics and Administrative Sciences</em>. He is the author of the book <em>Deneyimsel Pazarlama</em> (Experiential Marketing) and the editor of <em>Sürdürülebilir Pazarlama: Yeni Çağın Dinamikleri</em> (Sustainable Marketing). He serves as Managing Editor of <em>Trends in Business and Economics</em>, has been a member of the Quality Commission (KİİTA) at Atatürk University since 2024, and coordinates the non-thesis master's programme in marketing. He teaches undergraduate and graduate courses in marketing.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Position</b>Associate Professor of Marketing, Atatürk University</li>
+      <li><b>Editorial</b>Managing Editor, <em>Trends in Business and Economics</em> (e-ISSN 2822-2652)</li>
+      <li><b>Quality assurance</b>Member, Quality Commission (KİİTA), Atatürk University, 2024–present</li>
+      <li><b>Teaching</b>Marketing, integrated marketing communication, research methods, generative AI</li>
+    </ul>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <h2>Editorial and academic service</h2>
+    <ul class="areas">
+      <li><strong>Managing Editor</strong><span><a href="https://dergipark.org.tr/en/pub/trendbusecon"><em>Trends in Business and Economics</em></a>, a peer-reviewed, open-access journal published by Atatürk University on DergiPark (e-ISSN 2822-2652). Oversees the editorial workflow, peer review, publication ethics and indexing work.</span></li>
+      <li><strong>Quality Commission (KİİTA)</strong><span>Member, Atatürk University, 2024–present.</span></li>
+      <li><strong>Programme Coordinator</strong><span>Non-thesis Master's Programme in Marketing, Faculty of Economics and Administrative Sciences, Atatürk University.</span></li>
+      <li><strong>Peer review</strong><span>Reviewer for academic journals in marketing and business.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research areas</h2>
+    <ul class="areas">
+      <li><strong>Consumer behavior</strong><span>Impulse and unplanned buying, FOMO, revenge and forgiveness, counterfeit purchase intention</span></li>
+      <li><strong>Brand management</strong><span>Brand hate, brand experience, brand anthropomorphism and brand trust</span></li>
+      <li><strong>Experiential marketing</strong><span>Experiential practices and brand preference, anthropomorphic mascots</span></li>
+      <li><strong>Digital marketing and AI</strong><span>AI-driven consumer manipulation, dark patterns, AI assistants in e-commerce</span></li>
+      <li><strong>Green and sustainable marketing</strong><span>Green buying, green claims, freeganism and anti-consumption</span></li>
+      <li><strong>Methods</strong><span>Experimental design, structural equation modeling, mediation and moderation analysis, netnography</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Selected publications</h2>
+    <ol class="pubs" id="pubList"></ol>
+    <p class="doi" style="margin-top:16px">Full list: <a href="https://openalex.org/A5075666873">OpenAlex</a> and <a href="https://avesis.atauni.edu.tr/kadir.deligoz">AVESIS</a>.</p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap two">
+    <div>
+      <h2>Education</h2>
+      <ul class="edu">
+        <li><span class="y">2018</span><span>PhD, Production Management and Marketing, Atatürk University</span></li>
+        <li><span class="y">2014</span><span>MSc, Production Management and Marketing, Atatürk University</span></li>
+        <li><span class="y">2012</span><span>BA, Business Administration, Atatürk University</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Books and edited volumes</h2>
+      <ul class="edu">
+        <li><span class="y">2025</span><span><em>Sürdürülebilir Pazarlama: Yeni Çağın Dinamikleri</em> [Sustainable Marketing: Dynamics of a New Era] (Ed.). Özgür Publications. <a href="https://doi.org/10.58830/ozgur.pub694">doi:10.58830/ozgur.pub694</a></span></li>
+        <li><span class="y">2016</span><span><em>Deneyimsel Pazarlama</em> [Experiential Marketing].</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="profiles" class="band">
+  <div class="wrap">
+    <h2>Research profiles</h2>
+    <ul class="prof">
+      <li><a href="https://orcid.org/0000-0003-3247-9223">ORCID<small>0000-0003-3247-9223</small></a></li>
+      <li><a href="https://scholar.google.com/citations?user=LPA8eDMAAAAJ">Google Scholar<small>LPA8eDMAAAAJ</small></a></li>
+      <li><a href="https://openalex.org/A5075666873">OpenAlex<small>A5075666873</small></a></li>
+      <li><a href="https://www.semanticscholar.org/author/2135528493">Semantic Scholar<small>2135528493</small></a></li>
+      <li><a href="https://avesis.atauni.edu.tr/kadir.deligoz">AVESIS, Atatürk University<small>avesis.atauni.edu.tr/kadir.deligoz</small></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Kadir Deligöz · Atatürk University, Erzurum, Türkiye · Last updated December 2026</div></footer>
+
+<script>
+{
+  const pubs = [
+    {a:"Bayram, H., & Deligöz, K.", y:2026, t:"How brand experience shapes the impact of brand hate on purchase intention?", v:"Hitit Sosyal Bilimler Dergisi, 19(1), 246–267", d:"10.17218/hititsbd.1826660"},
+    {a:"Deligöz, K.", y:2025, t:"Consumer manipulation with artificial intelligence: Dark patterns and hidden techniques", v:"In Consumer, Marketing, AI: Dark Sides and Ethics. Özgür Publications", d:"10.58830/ozgur.pub710.c3029"},
+    {a:"Deligöz, K., & Kömeç, M.", y:2023, t:"İntikam arzusu ve faydacı tüketimin affetme davranışı üzerindeki etkisi", tr:"The effect of revenge desire and utilitarian consumption on forgiveness behavior", v:"Journal of Business Research-Turk, 15(1)", d:"10.20491/isarder.2023.1595"},
+    {a:"Deligöz, K., & Taşcı, M. F.", y:2022, t:"Freeganism in consumption society: A netnographic research study", v:"International Journal of Ecosystems and Ecology Science, 12(4), 213–226", d:"10.31407/ijees12.426"},
+    {a:"Deligöz, K., & Ünal, S.", y:2021, t:"The effect of anthropomorphic mascot on the purchasing intention of consumers: An experimental study", v:"Sosyoekonomi", d:"10.17233/sosyoekonomi.2021.04.11"},
+    {a:"Erciş, A., Deligöz, K., & Mutlu, M.", y:2020, t:"Öğrencilerin FOMO ve plansız satın alma davranışları üzerine bir uygulama", tr:"FOMO and unplanned buying behavior among students", v:"Atatürk Üniversitesi İktisadi ve İdari Bilimler Dergisi", d:"10.16951/atauniiibd.772544"},
+    {a:"Deligöz, K., Erciş, A., & Gül, B.", y:2019, t:"Yeşil pazarlama faaliyetlerinin tüketici satın alma davranışına etkileri: Erzurum ili örneği", tr:"Effects of green marketing activities on consumer buying behavior: The case of Erzurum", v:"International Journal of Academic Value Studies", d:"10.29228/javs.38810"},
+    {a:"Deligöz, K., & Ünal, S.", y:2017, t:"Deneyimsel pazarlama uygulamalarının marka tercihi üzerindeki etkisini belirlemeye yönelik bir araştırma (Kahve Dünyası ve Starbucks örneği)", tr:"The effect of experiential marketing practices on brand preference: Kahve Dünyası and Starbucks", v:"Atatürk Üniversitesi İktisadi ve İdari Bilimler Dergisi", u:"https://dergipark.org.tr/tr/pub/atauniiibd/issue/45085/563124"},
+    {a:"Deligöz, K., & Yapraklı, T. Ş.", y:2016, t:"The other face of customer relationship management: Application on GSM operators in Erzurum", v:"Pamukkale University Journal of Social Sciences Institute", d:"10.5505/pausbed.2016.72692"}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("pubList").innerHTML = pubs.map(p => {
+    const link = p.d ? `<a class="doi" href="https://doi.org/${esc(p.d)}">doi:${esc(p.d)}</a>` : `<a class="doi" href="${esc(p.u)}">Full text on DergiPark</a>`;
+    const tr = p.tr ? ` <span class="tr">[${esc(p.tr)}]</span>` : "";
+    return `<li><p class="cite">${esc(p.a)} (${p.y}). ${esc(p.t)}${/[?!.]$/.test(p.t) ? "" : "."}${tr} <em>${esc(p.v)}</em>. ${link}</p></li>`;
+  }).join("");
+}
+</script>
+</body>
+</html>
